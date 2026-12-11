@@ -1,0 +1,29 @@
+1. Kontrak Fungsi:
+    - Parameter  : pertanyaan (str), min_angka (int), max_angka (int atau None)
+    - Return     : int (bilangan bulat valid sesuai rentang)
+    - Prasyarat  : min_angka <= max_angka (jika max_angka diisi)
+    - Kasus Batas: input huruf/simbol, angka < min_angka, atau angka > max_angka
+
+2.  Kontrak Fungsi:
+    - Parameter  : hadir (int), total_pertemuan (int)
+    - Return     : float (persentase kehadiran 0.0 - 100.0)
+    - Prasyarat  : total_pertemuan > 0
+    - Kasus Batas: total_pertemuan <= 0 mengembalikan 0.0 (cegah dibagi nol)
+
+3.  Kontrak Fungsi:
+    - Parameter  : daftar_mhs (list of dict)
+    - Return     : None (menambahkan data mahasiswa ke akhir file txt)
+    - Prasyarat  : setiap dict punya key 'nim', 'nama', 'hadir'
+    - Kasus Batas: file belum ada akan otomatis dibuatkan baru oleh mode='a'
+
+4. Kontrak Fungsi:
+    - Parameter  : tidak ada
+    - Return     : list of dict (berisi data mahasiswa dari file txt)
+    - Prasyarat  : format tiap baris di file adalah NIM|Nama|Hadir
+    - Kasus Batas: file belum ada (FileNotFoundError) atau file kosong
+
+5. Kontrak Fungsi:
+    - Parameter  : daftar_mhs (list of dict), total_pertemuan (int)
+    - Return     : None (mencetak hasil rekapitulasi dan daftar < 75.0% ke layar)
+    - Prasyarat  : daftar_mhs tidak kosong dan total_pertemuan > 0
+    - Kasus Batas: kehadiran tepat 75.0% berstatus LULUS, list kosong ditangani aman
