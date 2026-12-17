@@ -4,6 +4,10 @@ Program Python berbasis CLI (*Command Line Interface*) sederhana untuk mencatat,
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 
+Dandi Khafid Putra Pratama (26084000010)
+Aurelia dwi natasya (26084000001)
+Dimas Aditya (26084000004)
+
 ## Fitur Utama
 
 - **Validasi Input Angka:** Memastikan input total pertemuan, jumlah mahasiswa, dan jumlah kehadiran berupa bilangan bulat valid sesuai batas minimum/maksimum.
