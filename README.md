@@ -48,14 +48,10 @@ python "mini projek presensi.py"
 
 ## Struktur Fungsi
 
-| Fungsi | Tugas |
-| :--- | :--- |
-| `minta_angka(pertanyaan, min_angka, max_angka=None)` | Meminta dan memvalidasi input bilangan bulat dari pengguna. |
-| `hitung_persen(hadir, total_pertemuan)` | Menghitung persentase kehadiran (2 desimal). |
-| `simpan_ke_file(daftar_mhs)` | Menambahkan daftar data mahasiswa ke `presensi.txt`. |
-| `baca_dari_file()` | Membaca dan mem-parsing data mahasiswa dari `presensi.txt`. |
-| `tampilkan_rekap(daftar_mhs, total_pertemuan)` | Menampilkan hasil rekap dan daftar mahasiswa di bawah 75%. |
-
-## Teknologi
-
-- **Python 3** (hanya menggunakan *built-in library*, tanpa dependensi eksternal)[cite: 1].
+| Fungsi | Parameter | Return | Kasus Batas Utama |
+| :--- | :--- | :--- | :--- |
+| `minta_angka` | `pertanyaan` (`str`), `min_angka` (`int`), `max_angka` (`int \| None`) | `int` | Menolak huruf/simbol serta angka di luar rentang. |
+| `hitung_persen` | `hadir` (`int`), `total_pertemuan` (`int`) | `float` | Mengembalikan `0.0` jika `total_pertemuan <= 0`. |
+| `simpan_ke_file` | `daftar_mhs` (`list of dict`) | `None` | Membuat file baru otomatis (mode `'a'`) jika belum ada. |
+| `baca_dari_file` | *Tidak ada* | `list of dict` | Membaca format baris `'NIM|Nama|Hadir'` dari file teks. |
+| `tampilkan_rekap` | `daftar_mhs` (`list of dict`), `total_pertemuan` (`int`) | `None` | Tepat `75.0%` berstatus LULUS; data kosong ditangani aman. |
